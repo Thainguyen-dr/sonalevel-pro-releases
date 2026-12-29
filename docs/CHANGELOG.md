@@ -1,5 +1,10 @@
 # VOCALURE PRO — Có gì mới
 
+## 1.1.0
+
+- Cân ngay trên track chính: tiếng đã cân thay đúng chỗ clip cũ, giữ liên kết với hình. Tự giữ một bản sao timeline trước khi thay.
+- Vẫn còn chế độ đặt lên track mới.
+
 ## 1.0.1 — 29/12/2026
 
 Kiểm tra bản mới ổn định hơn: không còn bị GitHub giới hạn số lần hỏi.
