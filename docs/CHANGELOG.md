@@ -1,4 +1,10 @@
-# VOCALURE PRO — Có gì mới
+# SonaLevel Pro — Có gì mới
+
+## 1.2.0
+
+- Tên mới: **SonaLevel Pro** (trước là VOCALURE PRO). Bộ cài tự thay bản cũ, giữ cài đặt và các tệp tiếng đã cân.
+- Có bản mới thì bảng thông báo hiện ngay khi mở plug-in, ghi rõ có gì mới.
+- Nút «Cập nhật ngay» tự tải và cài, không phải vào trang web.
 
 ## 1.1.0
 

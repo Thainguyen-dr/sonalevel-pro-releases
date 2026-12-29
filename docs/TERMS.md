@@ -1,8 +1,8 @@
-# VOCALURE PRO — Điều khoản sử dụng
+# SonaLevel Pro — Điều khoản sử dụng
 
 Tác giả: **ĐỖ QUỐC THÁI NGUYÊN** · cập nhật 29/12/2026
 
-1. **Chấp nhận điều khoản.** Cài đặt hoặc sử dụng VOCALURE PRO nghĩa là bạn đồng ý với điều khoản này. Nếu không đồng ý, vui lòng gỡ phần mềm.
+1. **Chấp nhận điều khoản.** Cài đặt hoặc sử dụng SonaLevel Pro nghĩa là bạn đồng ý với điều khoản này. Nếu không đồng ý, vui lòng gỡ phần mềm.
 2. **Quyền sử dụng.** Miễn phí cho cá nhân và công việc, kể cả dựng phim nhận tiền của khách hàng. Bạn được chia sẻ bản cài đặt gốc còn nguyên thông tin tác giả.
 3. **Điều không được làm.** Khi chưa có văn bản đồng ý của tác giả: không bán lại, cho thuê, đổi tên, gỡ thông tin tác giả, hoặc sửa mã nguồn để phát hành dưới tên khác; không dùng vào việc trái pháp luật.
 4. **Nội dung của bạn.** Bạn giữ toàn quyền với âm thanh và video của mình và chịu trách nhiệm có quyền hợp pháp với nội dung đó. Phần mềm không sửa hay xoá tệp gốc.
