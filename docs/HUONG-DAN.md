@@ -1,0 +1,24 @@
+# VOCALURE PRO — Hướng dẫn
+
+1. Mở timeline trong DaVinci Resolve, bấm chọn clip cần cân (chọn hình hay tiếng đều được).
+2. Vào **Workspace › Scripts › VOCALURE PRO - Can am luong**.
+3. Chọn mức cân và độ to, bấm **CÂN ÂM LƯỢNG**.
+
+Tiếng đã cân nằm ở track mới tên `VOCALURE A…`, màu vàng. Tiếng cũ chỉ bị tắt. Bấm **Hoàn tác** để trở lại như cũ.
+
+**Hiệu ứng.** Khi cân, sóng tiếng trong cửa sổ chuyển từ xám sang vàng và tự đều lại, playhead chạy theo clip, clip đã cân hiện lần lượt trên timeline. Bỏ dấu tích «Hiệu ứng» nếu muốn chạy nhanh nhất. Đừng thao tác trong DaVinci khi đang cân.
+
+| Mức | Dùng khi |
+|---|---|
+| Nhẹ | Muốn giữ to nhỏ tự nhiên, tiếng không khí, nhạc |
+| Vừa | Giọng nói, phỏng vấn, lời thề (nên dùng) |
+| Mạnh | Cần đều gần như phẳng, clip mạng xã hội |
+
+**Lưu ý**
+
+- Nên cân trước khi chỉnh volume, fade, EQ hay hiệu ứng trên clip và trên track: các chỉnh sửa đó không tự chuyển sang clip mới. Riêng Voice Isolation của clip được chép sang.
+- Clip đã đổi tốc độ, compound clip, tiếng 5.1 và tiếng ghép từ tệp khác được bỏ qua và báo tên.
+- Clip mới không liên kết với hình. Muốn cắt, dời cùng hình thì chọn cả hai rồi bấm **Link Clips**.
+- Đừng xoá thư mục `VOCALURE PRO` trong Movies (Mac) hoặc Videos (Windows) khi project còn dùng.
+
+**Gỡ cài đặt.** Windows: Settings › Apps. Mac: xoá `~/Library/Application Support/VOCALURE PRO` và tệp `VOCALURE PRO - Can am luong.lua` trong `~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility`.
